@@ -149,7 +149,7 @@ Expect to do more manual configuration with Salsify than with ecommerce platform
 
 **Attribute naming is custom**: Salsify lets admins define custom attribute names. Merchkit can't guess which attribute is "brand" if it's called "Manufacturer" in your Salsify instance. Verify attribute names before mapping.
 
-**No standard variant structure**: Salsify doesn't have "variants" like Shopify does. If you need variant-like behavior, you'll model it as related products or custom attributes.
+**Variant structure differs**: Salsify models variants as parent and child products, not as Shopify-style variants.
 
 **Assets (images) are complex**: Salsify digital assets don't sync smoothly. Manage images separately or use the API directly.
 
@@ -199,7 +199,7 @@ Akeneo auto-mapping is conservative since everything is custom-defined:
 
 **Families define structure**: In Akeneo, attributes belong to families. If two products have different families, they may have different available attributes. This can cause sync issues.
 
-**No variant support**: Like Salsify, Akeneo doesn't have true variants. Model variants as related products or use custom attributes.
+**Product models hold the variants**: Akeneo groups variants under product models, with up to two levels of variation (for example color, then size). Check how your product models map to Merchkit's parent and variant products during setup.
 
 **Media assets are complex**: Images and files in Akeneo don't sync automatically. Manage separately.
 
@@ -207,6 +207,7 @@ Akeneo auto-mapping is conservative since everything is custom-defined:
 
 ### Export Considerations
 
+- The connection runs both ways: Merchkit imports products from Akeneo and writes enriched values back to your existing Akeneo attributes
 - Akeneo syncs are slower (heavily customized)
 - Attributes must exist in Akeneo before mapping (you can't create new ones from Merchkit)
 - Locales must match what you've configured in Akeneo
