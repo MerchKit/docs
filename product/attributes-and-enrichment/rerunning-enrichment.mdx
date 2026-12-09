@@ -93,7 +93,7 @@ This takes a few extra steps, but it's the only way to isolate a single attribut
 Check that your prompt actually changed. Small tweaks (removing one word) might not create visible differences. Try a more substantial change (add a paragraph about target audience, change tone from "technical" to "friendly").
 
 **I lost my manual edits.**
-You used Generate All on attributes you'd manually edited. Switch to "Generate Empty Only" next time to preserve your work. If the damage is recent, you can undo with Ctrl+Z or Cmd+Z immediately.
+Open **Jobs**, find the attribute-generation run and select **Undo**. Check the job name, then confirm with **Undo job**. Merchkit restores the affected values to their state before the run, overwriting later edits to those cells. Undo is available for eligible runs within 13 days of their start and cannot itself be reversed. For the next run, choose **Generate Empty Attributes Only** to preserve populated cells.
 
 **Some products didn't generate new values.**
 Check if those products have required attributes that are still empty (e.g., a missing "Brand" field that your prompt depends on). The AI won't generate values if it doesn't have the inputs it needs. Fill in required fields first, then re-run.

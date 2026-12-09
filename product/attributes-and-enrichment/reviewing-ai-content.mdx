@@ -23,7 +23,7 @@ Your enrichment results live in the same Products table where you work every day
 
 ## Rationale, Citations, and Confidence Rating
 
-When available, rationale explains how the model arrived at a value, confidence describes the model’s assessment, and a source reference points to supporting context. Use these to decide what to inspect; none is an independent accuracy check.
+Every high-confidence AI-generated attribute has an attached evidence source. If the available material does not support a value, Merchkit flags the gap for human review. Ask the supplier or factory for the missing specification, attach it to the product and rerun enrichment for that attribute.
 
 ### Check a generated value against its source
 
@@ -43,7 +43,7 @@ Before starting, generate a value with an AI prompt attribute that has the relev
 
 ### When a source is missing
 
-Source citations are optional, model-reported primary references for newly prompt-generated values. They are not an exhaustive list of everything the model considered.
+For a newly generated prompt attribute, the source identifies the primary evidence for a high-confidence value. The reference can point to a document, product attribute, image or webpage.
 
 - Older prompt-generated values need regeneration to gain this information; adding a source does not annotate existing values automatically.
 - Manual value edits clear the AI provenance, including source, rationale and confidence.
@@ -51,7 +51,7 @@ Source citations are optional, model-reported primary references for newly promp
 - The reference may be an attribute name or the aggregate **Product Images**, rather than a link to one exact image.
 - CSV exports and public API responses do not include this source metadata.
 
-An absent citation is not evidence that a value is wrong, and a citation is not evidence that it is right. Review the underlying information before publishing.
+For example, if a chair description says “solid oak” but the supplier sheet only specifies an oak finish, flag the material for follow-up. Ask the factory to confirm the construction before publishing that claim.
 
 ## Review what a generation job wrote
 
