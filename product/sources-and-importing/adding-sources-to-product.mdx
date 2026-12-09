@@ -144,12 +144,12 @@ This requires `views.manage` and changes the default for your account, not just 
 
 **"Where do I see if the AI read my sources?"**
 - Sources are read during enrichment runs. You don't see a real-time log, but the AI uses them to generate attribute values.
-- Compare the generated values with supplier evidence. For supported new prompt generations, inspect the optional **Source**, **Rationale** and **Confidence** information; see [Reviewing AI content](/product/attributes-and-enrichment/reviewing-ai-content).
+- Compare the generated value with its supporting evidence. For a high-confidence prompt-generated value, open **Source** to inspect the reference. See [Reviewing AI content](/product/attributes-and-enrichment/reviewing-ai-content).
 
 - **A column is missing:** check the editor's column visibility control and account-default view. Column labels are workspace-specific.
 - **A value is read-only:** check your data-source permissions and whether the attribute itself is editable. The inverse **Products** reference is read-only.
 - **Refresh is missing:** it applies to URL sources. Text and uploaded-file sources do not have the same refresh action.
-- **The source is linked, but a generated value has no citation:** citations are optional and appear only on supported new prompt generations. See [AI review limits](/product/attributes-and-enrichment/reviewing-ai-content#when-a-source-is-missing).
+- **The linked source omits the specification:** Merchkit flags the gap for review. Ask the supplier or factory for the specification, add the evidence and regenerate the affected attribute. See [When a source is missing](/product/attributes-and-enrichment/reviewing-ai-content#when-a-source-is-missing).
 
 ## Next Steps
 
