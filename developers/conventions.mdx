@@ -66,6 +66,23 @@ from reads. `attributes` never contains `null` or `""`. Whitespace-only strings 
 so trim before writing if you need to. `filter[key][exists]=false` matches cleared and never-set
 alike.
 
+### Select values
+
+A `single_select_list` value must be exactly one of the attribute's `acceptable_values`. A
+`multi_select_list` value is the same string a read returns: its options separated by commas. Wrap
+an option that contains a comma in double quotes. Every option must be one of the attribute's
+`acceptable_values`, or the write fails with `not_an_acceptable_value`.
+
+```json
+{
+  "attributes": {
+    "sales_channels": "Online Store,Point of Sale,\"Trade, Wholesale\""
+  }
+}
+```
+
+Spaces after the commas are accepted and dropped. A JSON array of option names is not accepted.
+
 ### Reference stubs and symmetric writes
 
 A single reference reads as `{id, type, label}`. A list reference reads as an ordered array of those

@@ -291,7 +291,7 @@ instead of a code.
 | `expected_uuid_array` | A list-reference key given something other than an array of UUIDs / `{id}` stubs | Send an array; it replaces the whole list |
 | `expected_url` | A `url` attribute value isn't an `http(s)` URL | Send a full URL including the scheme |
 | `expected_json` | A `json` attribute value doesn't parse | Send valid JSON (as a string) |
-| `not_an_acceptable_value` | A select value isn't one of the attribute's options — the error echoes `acceptable_values` | Pick from the echoed list, or extend the definition via `PATCH /v1/attributes/{key}` |
+| `not_an_acceptable_value` | A select value isn't one of the attribute's options — the error echoes `acceptable_values` | Pick from the echoed list, or extend the definition via `PATCH /v1/attributes/{key}`. A multi-select takes comma-separated options; see [Select values](/developers/conventions#select-values) |
 | `required` | Create is missing the type's primary attribute (e.g. `product_name`) | Include the primary key — it's `is_primary: true` in `GET /v1/attributes` |
 | `referenced_entity_not_found` | A reference target UUID doesn't exist in this workspace | Create or look up the target first; foreign-workspace ids are invisible |
 | `self_reference` | `parent_id` equals the entity's own id | An entity cannot be its own parent |
